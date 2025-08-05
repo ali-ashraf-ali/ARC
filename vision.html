@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="ph/ARC.png">
+    <title>our Vision</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f0f2f5;
+            line-height: 1.6;
+            direction: rtl; /* اتجاه النص من اليمين لليسار */
+            text-align: right;
+        }
+
+        .section {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 40px;
+        }
+
+        .section:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .section img {
+            width: 50%;
+            height: auto;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-left: 20px;
+        }
+
+        .section:nth-child(even) img {
+            margin-left: 0;
+            margin-right: 20px;
+        }
+
+        .text-content {
+            width: 50%;
+            padding: 0 15px; /* إضافة مسافة داخلية للنص */
+        }
+
+        .text-content h2 {
+            font-size: 2em;
+            color: #333;
+            margin-top: 0;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: #ddd;
+            margin: 40px 0;
+        }
+
+        @media (max-width: 768px) {
+            .section {
+                flex-direction: column;
+                margin-bottom: 20px;
+            }
+
+            .section img, .text-content {
+                width: 100%;
+                margin-left: 0 !important;
+                margin-right: 0 !important;
+                padding: 0;
+            }
+
+            .section img {
+                margin-bottom: 20px !important;
+            }
+
+            .section:nth-child(even) .text-content {
+                order: 2; /* النص يظل تحت الصورة في جميع الحالات */
+            }
+
+            .section .text-content {
+                order: 2;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="section">
+        <img src="ph/1.jpg" alt="صورة توضيحية">
+        <div class="text-content">
+            <h2>The Ugliness of Capitalism</h2>
+            <p>Capitalism, often glorified as the engine of innovation and freedom, has in reality become a system of unchecked greed, inequality, and exploitation. While it promises opportunity, it often delivers oppression. The wealthy accumulate more wealth at the expense of the working class, and corporations exploit laborers in developing countries while reaping immense profits. Human beings are reduced to mere consumers, and value is measured by profit rather than well-being. Capitalism feeds on scarcity, encourages environmental destruction, and promotes a culture of individualism that undermines solidarity. In its purest form, capitalism prioritizes capital over people, profit over planet, and competition over compassion.</p>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="section">
+       
+        <div class="text-content">
+            <h2>Media and Smartphones: The Digital Chains of Our Minds</h2>
+            <p>We live in an age where smartphones and media platforms have colonized our consciousness. What was once a tool has become a master. Our thoughts, emotions, and decisions are now shaped by algorithms designed not to educate or liberate us, but to keep us addicted, angry, and divided. Scrolling has replaced reflection. Notifications dictate our attention. The constant flood of curated content blurs the line between reality and illusion, making it harder to think critically or live authentically. We are more connected than ever, yet lonelier and more anxious. This is not connectivity; it is captivity.</p>
+        </div>
+         <img src="ph/2.jpg" alt="صورة توضيحية">
+    </div>
+
+    <hr>
+
+    <div class="section">
+        <img src="ph/green.jpg" alt="صورة توضيحية">
+        <div class="text-content">
+            <h2>Climate Change and the Urgent Need for Clean Energy</h2>
+            <p>Climate change is no longer a distant threat—it is a present reality. From scorching heatwaves to devastating floods, our planet is screaming for help. The primary culprit? Fossil fuels. The continued reliance on coal, oil, and gas is driving our ecosystems to collapse. Clean energy is not just an alternative—it is a necessity. Solar, wind, and other renewable sources offer hope for a sustainable future, free from the pollution and power struggles tied to fossil energy. Embracing clean energy is not merely a technological shift; it is a moral obligation to protect the Earth for future generations. The time to act is now, before it’s too late.</p>
+        </div>
+    </div>
+
+</body>
+</html>

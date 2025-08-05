@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Our Cause</title>
+    <link rel="icon" type="image/png" href="ph/ARC.png">
+    <link rel="stylesheet" href="support.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="support-header">
+        <a href="#" class="support-logo">
+            <img src="ph/ARC.png" alt="ARC">
+            <h1>ARC</h1>
+        </a>
+    </header>
+
+    <main class="support-main">
+        <section class="donation-section">
+            <div class="donation-card">
+                <div class="donation-header">
+                    <h2>Make a Difference Today</h2>
+                    <p>Your contribution directly supports our mission to create a better and more sustainable world.</p>
+                </div>
+
+                <form class="donation-form">
+                    <div class="form-step active">
+                        <h3>1. Choose Your Donation</h3>
+                        <div class="donation-amounts">
+                            <button type="button" class="amount-btn active" data-amount="25" data-currency="USD">$25</button>
+                            <button type="button" class="amount-btn" data-amount="50" data-currency="USD">$50</button>
+                            <button type="button" class="amount-btn" data-amount="100" data-currency="USD">$100</button>
+                            <button type="button" class="amount-btn" data-amount="250" data-currency="USD">$250</button>
+                        </div>
+                        <div class="custom-amount-input">
+                            <input type="number" id="custom-donation" placeholder="Enter custom amount" min="5">
+                            <select id="currency" name="currency">
+                                <option value="USD" selected>USD</option>
+                                <option value="EUR">EUR</option>
+                                <option value="GBP">GBP</option>
+                                <option value="EGP">EGP</option>
+                            </select>
+                        </div>
+                        <button type="button" class="next-step-btn">Next Step</button>
+                    </div>
+
+                    <div class="form-step">
+                        <h3>2. Select Payment Method</h3>
+                        <div class="payment-methods">
+                            <button type="button" class="payment-btn" data-method="credit-card">
+                                <i class="fas fa-credit-card"></i>
+                                <span>Credit Card</span>
+                            </button>
+                            <button type="button" class="payment-btn" data-method="paypal">
+                                <i class="fab fa-paypal"></i>
+                                <span>PayPal</span>
+                            </button>
+                        </div>
+                        <button type="button" class="prev-step-btn">Back</button>
+                        <button type="button" class="next-step-btn">Next Step</button>
+                    </div>
+
+                    <div class="form-step">
+                        <h3>3. Your Information</h3>
+                        <div class="form-group">
+                            <label for="full-name">Full Name</label>
+                            <input type="text" id="full-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="billing-address">Billing Address</label>
+                            <input type="text" id="billing-address" required>
+                        </div>
+                        <button type="button" class="prev-step-btn">Back</button>
+                        <button type="submit" class="donate-button">Donate Now</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="support-footer">
+        <p>&copy; 2025 ARC. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const formSteps = document.querySelectorAll('.form-step');
+        const nextBtns = document.querySelectorAll('.next-step-btn');
+        const prevBtns = document.querySelectorAll('.prev-step-btn');
+        const amountBtns = document.querySelectorAll('.amount-btn');
+        const paymentBtns = document.querySelectorAll('.payment-btn');
+        const customInput = document.getElementById('custom-donation');
+        let currentStep = 0;
+
+        function updateFormSteps() {
+            formSteps.forEach((step, index) => {
+                step.classList.toggle('active', index === currentStep);
+            });
+        }
+
+        nextBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                if (currentStep < formSteps.length - 1) {
+                    currentStep++;
+                    updateFormSteps();
+                }
+            });
+        });
+
+        prevBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                if (currentStep > 0) {
+                    currentStep--;
+                    updateFormSteps();
+                }
+            });
+        });
+
+        amountBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                amountBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                customInput.value = '';
+            });
+        });
+
+        customInput.addEventListener('focus', () => {
+            amountBtns.forEach(b => b.classList.remove('active'));
+        });
+
+        paymentBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                paymentBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            });
+        });
+
+        // Initial setup
+        updateFormSteps();
+    </script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+/* Custom CSS for a standalone Support/Donation page */
+
+/* --------------------
+   General Styling
+   -------------------- */
+:root {
+    --primary-color: #3b82f6; /* A vibrant blue */
+    --secondary-color: #22c55e; /* A fresh green */
+    --background-color: #f8fafc;
+    --card-background: #ffffff;
+    --text-color-dark: #1e293b;
+    --text-color-light: #64748b;
+    --border-color: #e2e8f0;
+    --font-heading: 'Montserrat', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--background-color);
+    color: var(--text-color-dark);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --------------------
+   Header
+   -------------------- */
+.support-header {
+    background-color: var(--card-background);
+    padding: 20px 40px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.support-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: var(--text-color-dark);
+}
+
+.support-logo img {
+    height: 40px;
+    margin-right: 15px;
+}
+
+.support-logo h1 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+/* --------------------
+   Main Section
+   -------------------- */
+.support-main {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.donation-section {
+    max-width: 600px;
+    width: 100%;
+}
+
+.donation-card {
+    background-color: var(--card-background);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.donation-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.donation-header h2 {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.donation-header p {
+    font-size: 1rem;
+    color: var(--text-color-light);
+}
+
+.donation-form-container {
+    text-align: left;
+}
+
+.form-step {
+    display: none;
+}
+.form-step.active {
+    display: block;
+}
+
+.form-step h3 {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    color: var(--text-color-dark);
+    margin-bottom: 25px;
+}
+
+/* Amount Buttons */
+.donation-amounts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.amount-btn {
+    background-color: var(--background-color);
+    color: var(--text-color-dark);
+    border: 2px solid var(--border-color);
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.amount-btn.active,
+.amount-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--card-background);
+    border-color: var(--primary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom Amount Input */
+.custom-amount-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.custom-amount-input input {
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: var(--background-color);
+}
+
+.custom-amount-input select {
+    padding: 12px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--background-color);
+}
+
+/* Payment Methods */
+.payment-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.payment-btn {
+    background-color: var(--background-color);
+    color: var(--text-color-dark);
+    border: 2px solid var(--border-color);
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.payment-btn i {
+    font-size: 1.5rem;
+}
+
+.payment-btn.active,
+.payment-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--card-background);
+    border-color: var(--primary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Inputs */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: var(--background-color);
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+/* Buttons */
+.next-step-btn, .prev-step-btn, .donate-button {
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-top: 15px;
+    width: 100%;
+}
+
+.next-step-btn, .donate-button {
+    background-color: var(--primary-color);
+    color: var(--card-background);
+}
+
+.next-step-btn:hover, .donate-button:hover {
+    background-color: #2563eb;
+    transform: translateY(-2px);
+}
+
+.prev-step-btn {
+    background-color: var(--border-color);
+    color: var(--text-color-light);
+    margin-right: 10px;
+    max-width: 150px;
+}
+
+.prev-step-btn:hover {
+    background-color: #cbd5e1;
+}
+
+/* --------------------
+   Footer
+   -------------------- */
+.support-footer {
+    background-color: var(--text-color-dark);
+    color: var(--card-background);
+    text-align: center;
+    padding: 20px;
+}
+
+/* --------------------
+   Responsive
+   -------------------- */
+@media (min-width: 650px) {
+    .donation-form-container {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    .next-step-btn, .prev-step-btn {
+        width: auto;
+    }
+}

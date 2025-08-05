@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="ph/ARC.png">
+    <title> News & Insights</title>
+    <style>
+        /* General styles */
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+            direction: rtl;
+        }
+
+        /* Article card styles (modified) */
+        .article-card {
+            display: flex;
+            flex-direction: row-reverse;
+            width: 100%;
+            box-sizing: border-box;
+            padding: 20px 0; /* Add padding for spacing */
+        }
+
+        .article-link {
+            display: flex;
+            text-decoration: none;
+            color: inherit;
+            width: 100%;
+            flex-direction: row-reverse;
+        }
+
+        .article-image {
+            width: 40%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        .article-content {
+            padding: 0 25px; /* Adjust padding */
+            width: 60%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .article-content h2 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #333;
+            margin: 0 0 10px 0;
+        }
+
+        .article-content p {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.6;
+            margin: 0 0 15px 0;
+        }
+
+        .meta-tags {
+            font-size: 14px;
+            color: #666;
+            font-weight: 400;
+            margin-bottom: 5px;
+        }
+
+        .footer-meta {
+            font-size: 14px;
+            color: #999;
+            margin: 0;
+        }
+
+        /* Horizontal rule styles */
+        hr {
+            border: 0;                        
+            height: 5px;
+            background-color: #000000;
+            margin: 0; /* Remove margin to have a tight separator */
+        }
+
+        /* Responsive styles for smaller screens */
+        @media (max-width: 768px) {
+            .article-card {
+                flex-direction: column;
+            }
+            .article-link {
+                flex-direction: column;
+            }
+            .article-image {
+                width: 100%;
+                height: 200px;
+            }
+            .article-content {
+                width: 100%;
+                padding: 20px 0;
+            }
+            .article-content h2 {
+                font-size: 20px;
+            }
+        }
+
+        /* Hover effect (optional) */
+        .article-link:hover h2 {
+            color: #0066cc;
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="article-card">
+        <a href="#" class="article-link">
+            <img src="ph/1.jpg" alt="صورة توضيحية للخبر الأول" class="article-image">
+            <div class="article-content">
+                
+                <h2>UN tax talks could push polluters and billionaires to pay for harm to climate and nature</h2>
+                <p>Practices like tax dodging and profit shifting are depriving countries of vital resources needed for development and climate goals.</p>
+                <p class="footer-meta">Greenpeace International • 4 Aug 2025 • 3 min read</p>
+            </div>
+        </a>
+    </div>
+
+    <hr> <div class="article-card">
+        <a href="#" class="article-link">
+            <img src="ph/green.jpg" alt="صورة توضيحية للخبر الثاني" class="article-image">
+            <div class="article-content">               
+                <h2>Indonesian fishers respond to US seafood company’s attempt to dismiss forced labour suit</h2>
+                <p>This move is more than just a legal strategy; it is an attempt to avoid accountability, silence vulnerable workers, and protect corporate interests over human dignity.</p>
+                <p class="footer-meta">Greenpeace International • 1 Aug 2025 • 4 min read</p>
+            </div>
+        </a>
+    </div>
+
+</body>
+</html>
